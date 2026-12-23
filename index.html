@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080304">
+  <meta name="description" content="Links oficiais de LEVIH.">
+  <title>LEVIH • Links</title>
+  <link rel="icon" type="image/jpeg" href="perfil.jpg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+    :root { --red:#f0182d; --red2:#8e0715; --bg:#080304; --muted:#8c7478; }
+    * { box-sizing:border-box; }
+    html,body { margin:0; min-height:100%; }
+    body {
+      min-height:100vh; color:#f8eeee; background:
+        radial-gradient(ellipse at 50% 30%, rgba(111,0,14,.18), transparent 48%),
+        radial-gradient(ellipse at 50% 100%, rgba(70,0,8,.14), transparent 45%), var(--bg);
+      font-family:Inter,system-ui,sans-serif; display:flex; justify-content:center;
+      overflow-x:hidden; position:relative;
+    }
+    #particles { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:0; }
+    .ambient { position:fixed; width:420px; height:420px; border-radius:50%; filter:blur(100px); opacity:.11; background:#d00020; top:12%; left:50%; transform:translateX(-50%); pointer-events:none; }
+    main { position:relative; z-index:1; width:min(100% - 36px, 490px); padding:76px 0 36px; text-align:center; }
+    .avatar-wrap { width:124px; height:124px; margin:0 auto 22px; padding:5px; border-radius:50%; position:relative;
+      background:linear-gradient(145deg,#ff263b,#61000b 58%,#260006);
+      box-shadow:0 0 18px rgba(255,0,35,.35),0 0 55px rgba(220,0,30,.16); }
+    .avatar-wrap::before { content:""; position:absolute; inset:-8px; border:1px solid rgba(255,35,55,.26); border-radius:50%; animation:pulse 3s ease-in-out infinite; }
+    .avatar { width:100%; height:100%; display:block; object-fit:cover; border-radius:50%; border:2px solid #170306; }
+    h1 { margin:0; font-family:"Space Mono",monospace; font-size:clamp(27px,7vw,34px); font-weight:400; letter-spacing:.22em; padding-left:.22em; }
+    .subtitle { margin:12px 0 48px; color:#77565c; font-family:"Space Mono",monospace; font-size:10px; letter-spacing:.55em; padding-left:.55em; }
+    .links { display:grid; gap:15px; }
+    .link {
+      display:flex; align-items:center; gap:17px; min-height:82px; padding:15px 20px;
+      text-align:left; text-decoration:none; color:#f8eeee; border:1px solid rgba(142,12,29,.32);
+      border-radius:19px; background:linear-gradient(110deg,rgba(28,4,9,.86),rgba(17,3,6,.75));
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.025),0 8px 25px rgba(0,0,0,.12);
+      transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease,background .25s ease;
+      backdrop-filter:blur(8px);
+    }
+    .link:hover { transform:translateY(-3px); border-color:rgba(255,35,59,.65); background:linear-gradient(110deg,rgba(49,5,13,.94),rgba(22,3,7,.9)); box-shadow:0 10px 30px rgba(170,0,25,.13),inset 0 0 22px rgba(255,0,35,.035); }
+    .icon { width:48px; height:48px; flex:0 0 48px; display:grid; place-items:center; color:#f04459; border-radius:13px; background:rgba(150,8,28,.13); border:1px solid rgba(201,22,47,.13); }
+    .icon svg { width:22px; height:22px; fill:currentColor; }
+    .copy { min-width:0; flex:1; }
+    .name { display:block; font-size:15px; font-weight:600; margin-bottom:5px; }
+    .detail { display:block; color:#795d62; font-size:12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .arrow { color:#75434b; font-size:21px; padding-left:5px; transition:transform .2s,color .2s; }
+    .link:hover .arrow { color:#ff5367; transform:translateX(3px); }
+    footer { margin-top:56px; color:#43252b; font:10px "Space Mono",monospace; letter-spacing:.42em; padding-left:.42em; }
+    @keyframes pulse { 0%,100% { transform:scale(1); opacity:.65; } 50% { transform:scale(1.08); opacity:.18; } }
+    @media(max-width:480px) { main { padding-top:65px; } .subtitle { margin-bottom:39px; } .link { min-height:77px; padding:13px 16px; } }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important; } }
+  </style>
+</head>
+<body>
+  <div class="ambient"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <main>
+    <div class="avatar-wrap"><img class="avatar" src="perfil.jpg" alt="Foto de perfil de LEVIH"></div>
+    <h1>llevih</h1>
+    <p class="subtitle">LINKS</p>
+
+    <nav class="links" aria-label="Redes sociais e apoio">
+      <a class="link" href="https://livepix.gg/levih" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5Zm-7.8 9.2L12 15l7.8-3.8L22 12.3l-10 5-10-5 2.2-1.1Zm0 5L12 20l7.8-3.8L22 17.3l-10 5-10-5 2.2-1.1Z"/></svg></span>
+        <span class="copy"><span class="name">LivePix</span><span class="detail">Envie um incentivo via PIX</span></span><span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://youtube.com/@llevih7?si=yGIf6nyQwAZ3QKR-" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg></span>
+        <span class="copy"><span class="name">YouTube</span><span class="detail">@llevih7</span></span><span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://discord.gg/w5vMEFwXyB" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.1A19 19 0 0 0 15 3.7l-.6 1.2a17 17 0 0 0-4.8 0L9 3.7a19 19 0 0 0-4.7 1.4C1.3 9.5.5 13.8.9 18.1a19 19 0 0 0 5.8 2.9l1.2-1.9-1.9-.9.5-.4a13.5 13.5 0 0 0 11 0l.5.4-1.9.9 1.2 1.9a19 19 0 0 0 5.8-2.9c.5-5- .9-9.2-3.4-13ZM8.7 15.2c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></span>
+        <span class="copy"><span class="name">Discord</span><span class="detail">Entre na comunidade</span></span><span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://www.instagram.com/pwil__?lqvp=MWsxaXYzaThhZGk3eg==" target="_blank" rel="noopener noreferrer">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7Zm5 2.3a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0 2.2a3.3 3.3 0 1 0 0 6.6 3.3 3.3 0 0 0 0-6.6Zm5.8-3a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6Z"/></svg></span>
+        <span class="copy"><span class="name">Instagram</span><span class="detail">@pwil__</span></span><span class="arrow">›</span>
+      </a>
+    </nav>
+    <footer>LEVIH&nbsp; • &nbsp;2026</footer>
+  </main>
+  <script>
+    (() => {
+      const canvas = document.getElementById('particles');
+      const ctx = canvas.getContext('2d');
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let w, h, dots = [];
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = window.innerWidth; h = window.innerHeight;
+        canvas.width = w*dpr; canvas.height = h*dpr;
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        dots = Array.from({length: Math.min(65, Math.floor(w*h/15000))}, () => ({
+          x:Math.random()*w, y:Math.random()*h, r:Math.random()*1.5+.35,
+          a:Math.random()*.45+.12, s:Math.random()*.22+.05
+        }));
+      }
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of dots) {
+          ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+          ctx.fillStyle=`rgba(255,35,55,${p.a})`; ctx.shadowBlur=8; ctx.shadowColor='#ff1734'; ctx.fill();
+          if (!reduced) { p.y -= p.s; if (p.y < -4) { p.y=h+4; p.x=Math.random()*w; } }
+        }
+        if (!reduced) requestAnimationFrame(draw);
+      }
+      window.addEventListener('resize', resize);
+      resize(); draw();
+    })();
+  </script>
+</body>
+</html>
